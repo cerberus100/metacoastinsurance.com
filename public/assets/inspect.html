@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Logo Inspector</title>
+</head>
+
+<body style="background:white; padding:50px;">
+    <img id="target-logo" src="MCI_lockup_vertical_transparent.png" crossorigin="anonymous" />
+    <canvas id="canvas"></canvas>
+    <script>
+        const img = document.getElementById('target-logo');
+        img.onload = () => {
+            const canvas = document.getElementById('canvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = img.width;
+            canvas.height = img.height;
+            ctx.drawImage(img, 0, 0);
+        }
+    </script>
+</body>
+
+</html>
